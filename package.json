@@ -1,0 +1,24 @@
+{
+  "name": "reviewer-twin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Get reviewed by your toughest reviewer before they see your PR.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/twin.test.mjs",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "author": "Zunair Sarwar",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Zunairzz/reviewer-twin.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "typescript": "^7.0.2"
+  }
+}

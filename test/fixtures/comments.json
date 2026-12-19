@@ -1,0 +1,211 @@
+[
+ {
+  "id": 1000,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Can we get a test for the failure path?",
+  "path": "src/payments/refund.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/812",
+  "html_url": "https://github.com/acme/shop/pull/812#discussion_r1000",
+  "created_at": "2026-03-10T10:00:00Z"
+ },
+ {
+  "id": 1001,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Please add a unit test for this branch.",
+  "path": "src/payments/charge.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/790",
+  "html_url": "https://github.com/acme/shop/pull/790#discussion_r1001",
+  "created_at": "2026-04-11T10:00:00Z"
+ },
+ {
+  "id": 1002,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Missing tests for the retry case.",
+  "path": "src/orders/sync.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/771",
+  "html_url": "https://github.com/acme/shop/pull/771#discussion_r1002",
+  "created_at": "2026-05-12T10:00:00Z"
+ },
+ {
+  "id": 1003,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Where is the test for an empty cart?",
+  "path": "src/cart/total.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/760",
+  "html_url": "https://github.com/acme/shop/pull/760#discussion_r1003",
+  "created_at": "2026-06-13T10:00:00Z"
+ },
+ {
+  "id": 1004,
+  "user": {
+   "login": "alice"
+  },
+  "body": "This needs a regression test, it broke last month.",
+  "path": "src/payments/refund.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/801",
+  "html_url": "https://github.com/acme/shop/pull/801#discussion_r1004",
+  "created_at": "2026-07-14T10:00:00Z"
+ },
+ {
+  "id": 1005,
+  "user": {
+   "login": "alice"
+  },
+  "body": "nit: drop the console.log before merging",
+  "path": "src/payments/refund.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/790",
+  "html_url": "https://github.com/acme/shop/pull/790#discussion_r1005",
+  "created_at": "2026-08-15T10:00:00Z"
+ },
+ {
+  "id": 1006,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Leftover console.log here.",
+  "path": "src/cart/total.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/744",
+  "html_url": "https://github.com/acme/shop/pull/744#discussion_r1006",
+  "created_at": "2026-09-16T10:00:00Z"
+ },
+ {
+  "id": 1007,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Remove the debug log please.",
+  "path": "src/orders/sync.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/733",
+  "html_url": "https://github.com/acme/shop/pull/733#discussion_r1007",
+  "created_at": "2026-10-17T10:00:00Z"
+ },
+ {
+  "id": 1008,
+  "user": {
+   "login": "alice"
+  },
+  "body": "What happens if the gateway times out? This swallows the error.",
+  "path": "src/payments/charge.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/812",
+  "html_url": "https://github.com/acme/shop/pull/812#discussion_r1008",
+  "created_at": "2026-11-18T10:00:00Z"
+ },
+ {
+  "id": 1009,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Empty catch: at least log and rethrow, we lose failures here.",
+  "path": "src/payments/refund.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/801",
+  "html_url": "https://github.com/acme/shop/pull/801#discussion_r1009",
+  "created_at": "2026-03-10T10:00:00Z"
+ },
+ {
+  "id": 1010,
+  "user": {
+   "login": "alice"
+  },
+  "body": "`d` is not a descriptive name, call it order.",
+  "path": "src/orders/sync.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/771",
+  "html_url": "https://github.com/acme/shop/pull/771#discussion_r1010",
+  "created_at": "2026-04-11T10:00:00Z"
+ },
+ {
+  "id": 1011,
+  "user": {
+   "login": "alice"
+  },
+  "body": "This needs idempotency, refunds get retried by the queue.",
+  "path": "src/payments/refund.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/801",
+  "html_url": "https://github.com/acme/shop/pull/801#discussion_r1011",
+  "created_at": "2026-05-12T10:00:00Z"
+ },
+ {
+  "id": 1012,
+  "user": {
+   "login": "alice"
+  },
+  "body": "Why is this async?",
+  "path": "src/cart/total.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/760",
+  "html_url": "https://github.com/acme/shop/pull/760#discussion_r1012",
+  "created_at": "2026-06-13T10:00:00Z"
+ },
+ {
+  "id": 1013,
+  "user": {
+   "login": "bob"
+  },
+  "body": "nit: trailing whitespace",
+  "path": "src/ui/button.tsx",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/700",
+  "html_url": "https://github.com/acme/shop/pull/700#discussion_r1013",
+  "created_at": "2026-02-05T09:00:00Z"
+ },
+ {
+  "id": 1014,
+  "user": {
+   "login": "bob"
+  },
+  "body": "typo in the label",
+  "path": "src/ui/button.tsx",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/702",
+  "html_url": "https://github.com/acme/shop/pull/702#discussion_r1014",
+  "created_at": "2026-03-05T09:00:00Z"
+ },
+ {
+  "id": 1015,
+  "user": {
+   "login": "bob"
+  },
+  "body": "nit: formatting",
+  "path": "src/ui/modal.tsx",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/705",
+  "html_url": "https://github.com/acme/shop/pull/705#discussion_r1015",
+  "created_at": "2026-04-05T09:00:00Z"
+ },
+ {
+  "id": 1016,
+  "user": {
+   "login": "bob"
+  },
+  "body": "Avoid `any` here, use the Order type.",
+  "path": "src/orders/sync.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/771",
+  "html_url": "https://github.com/acme/shop/pull/771#discussion_r1016",
+  "created_at": "2026-05-05T09:00:00Z"
+ },
+ {
+  "id": 1017,
+  "user": {
+   "login": "dependabot[bot]"
+  },
+  "body": "Bumps lodash",
+  "path": "package.json",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/650",
+  "html_url": "https://github.com/acme/shop/pull/650#discussion_r1017",
+  "created_at": "2026-01-01T00:00:00Z"
+ },
+ {
+  "id": 1018,
+  "user": {
+   "login": "github-actions[bot]"
+  },
+  "body": "Coverage dropped",
+  "path": "src/a.ts",
+  "pull_request_url": "https://api.github.com/repos/acme/shop/pulls/651",
+  "html_url": "https://github.com/acme/shop/pull/651#discussion_r1018",
+  "created_at": "2026-01-01T00:00:00Z"
+ }
+]
